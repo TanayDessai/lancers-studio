@@ -1,0 +1,145 @@
+.window {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-dark);
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.title {
+  flex: 1;
+}
+
+.live {
+  color: var(--white);
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 1fr 190px;
+}
+
+.stage {
+  position: relative;
+  overflow: hidden;
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 34vw, 460px);
+  cursor: grab;
+  /* Horizontal drags rotate; vertical swipes still scroll the page on touch. */
+  touch-action: pan-y;
+}
+
+.canvas:active {
+  cursor: grabbing;
+}
+
+.tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+  background: var(--white);
+  color: var(--charcoal);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 6px 8px;
+}
+
+.hint {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-dark);
+  pointer-events: none;
+}
+
+.hud {
+  margin: 0;
+  display: grid;
+  align-content: start;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.hud > div {
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hud dt {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-dark);
+}
+
+.hud dd {
+  margin: 6px 0 0;
+  font-size: clamp(20px, 1.8vw, 26px);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.progress dd {
+  height: 4px;
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.progress dd span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--white);
+}
+
+@media (max-width: 560px) {
+  .body {
+    grid-template-columns: 1fr;
+  }
+
+  .hud {
+    grid-template-columns: repeat(2, 1fr);
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .progress {
+    grid-column: 1 / -1;
+  }
+}

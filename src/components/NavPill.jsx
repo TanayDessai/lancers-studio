@@ -3,7 +3,7 @@ import styles from './NavPill.module.css';
 export default function NavPill({ content, onOpenMenu }) {
   return (
     <nav className={styles.pill}>
-      <a className={styles.brand} href="#top">
+      <a className={styles.brand} href={content.home.href}>
         <img src="/assets/mark-white.svg" alt="" />
         {content.logoLabel}
       </a>

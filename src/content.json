@@ -525,6 +525,126 @@
       ]
     }
   },
+  "software": {
+    "eyebrow": "◆ IT services — Software development",
+    "headline": "Software built by engineers who know how facades get made",
+    "body": "Alongside our engineering work, we design and build software. Because we draft, model and quantify facades every day, we know where the hours are lost, and we build tools that win them back. Facade-specific when you need it, general-purpose when you don't: we take on software projects for any business.",
+    "offerings": [
+      {
+        "code": "S-01",
+        "label": "Facade & BIM automation",
+        "body": "Revit add-ins, Dynamo and Grasshopper scripts and AutoCAD routines that generate panels, tag, dimension and schedule in minutes instead of days.",
+        "tags": [
+          "Revit API",
+          "Dynamo",
+          "Grasshopper",
+          "AutoCAD"
+        ]
+      },
+      {
+        "code": "S-02",
+        "label": "Estimation & BOQ software",
+        "body": "Quoting tools that read quantities from your models and drawings, apply your rates and produce costed BOQs and tender documents.",
+        "tags": [
+          "Take-off",
+          "Costing",
+          "Excel → web"
+        ]
+      },
+      {
+        "code": "S-03",
+        "label": "Project & production tracking",
+        "body": "One place to track drawings, approvals, RFIs, fabrication and site installation, so the office, workshop and site see the same status.",
+        "tags": [
+          "Drawing register",
+          "RFIs",
+          "Fabrication",
+          "Site"
+        ]
+      },
+      {
+        "code": "S-04",
+        "label": "Custom web & mobile apps",
+        "body": "Client portals, dashboards and internal tools built around how your team actually works, for facade firms and for any other business.",
+        "tags": [
+          "Web apps",
+          "Mobile",
+          "Portals",
+          "Dashboards"
+        ]
+      },
+      {
+        "code": "S-05",
+        "label": "Integrations, data & cloud",
+        "body": "Connect your ERP, CRM, BIM models and spreadsheets. APIs, automated reports and secure cloud hosting.",
+        "tags": [
+          "APIs",
+          "ERP / CRM",
+          "Reporting",
+          "Cloud"
+        ]
+      },
+      {
+        "code": "S-06",
+        "label": "Support & maintenance",
+        "body": "We stay on after launch: hosting, updates, fixes and new features as your business grows.",
+        "tags": [
+          "Hosting",
+          "Updates",
+          "SLA support"
+        ]
+      }
+    ],
+    "demoLabel": "Facade tracker — demo build",
+    "processTitle": "How we work",
+    "process": [
+      {
+        "index": "01",
+        "label": "Discover",
+        "body": "We look at your current workflow and agree on what the software must do."
+      },
+      {
+        "index": "02",
+        "label": "Prototype",
+        "body": "A clickable prototype or working script you can try before we commit to the full build."
+      },
+      {
+        "index": "03",
+        "label": "Build",
+        "body": "Short build cycles with regular demos, so you see progress every week."
+      },
+      {
+        "index": "04",
+        "label": "Launch & support",
+        "body": "Deployment, training for your team and ongoing support."
+      }
+    ],
+    "audienceTitle": "Who we build for",
+    "audiences": [
+      "Facade fabricators",
+      "Facade & curtain wall contractors",
+      "Facade consultants",
+      "Architects & engineers",
+      "Main contractors & developers",
+      "Any business with a process to digitise"
+    ],
+    "cta": {
+      "eyebrow": "◆ Start a software project",
+      "headline": "Have a workflow that should be software?",
+      "body": "Tell us how your team works today: the spreadsheets, the repetitive drafting, the status calls. We will review it and propose a solution, with a clear scope, timeline and cost before any build begins.",
+      "kicker": "Let's build it.",
+      "buttons": [
+        {
+          "label": "↳ Email the studio",
+          "href": "mailto:lanceruniverse@gmail.com?subject=Software%20project%20enquiry"
+        },
+        {
+          "label": "↳ Call +91 77387 79615",
+          "href": "tel:+917738779615"
+        }
+      ]
+    }
+  },
   "cta": {
     "eyebrow": "◆ Contact",
     "headline": "Have a facade that needs to be engineered, detailed or coordinated?",
@@ -579,6 +699,10 @@
       {
         "label": "Capability",
         "href": "#capability"
+      },
+      {
+        "label": "Software",
+        "href": "/software/"
       },
       {
         "label": "Contact",

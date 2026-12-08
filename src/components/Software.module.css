@@ -1,0 +1,153 @@
+.section {
+  background: var(--charcoal);
+  color: var(--white);
+  padding: var(--section-pad) var(--gutter);
+}
+
+.inner {
+  max-width: var(--max-wide);
+  margin: 0 auto;
+}
+
+.header {
+  display: grid;
+  gap: 26px;
+  margin-bottom: clamp(44px, 6vw, 72px);
+}
+
+.headline {
+  max-width: 22ch;
+}
+
+.body {
+  margin: 0;
+  max-width: 58ch;
+  font-size: var(--fs-body);
+  line-height: 1.75;
+  color: var(--muted-dark);
+}
+
+.demo {
+  margin-bottom: clamp(20px, 2.4vw, 32px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(12px, 1.4vw, 20px);
+}
+
+.card {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: clamp(18px, 2vw, 28px);
+}
+
+.code {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted-dark);
+}
+
+.label {
+  margin: 0;
+  font-size: clamp(18px, 1.5vw, 22px);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.018em;
+  text-wrap: pretty;
+}
+
+.text {
+  margin: 0;
+  font-size: clamp(14px, 1.05vw, 16px);
+  line-height: 1.6;
+  color: var(--muted-dark);
+  text-wrap: pretty;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 4px 8px;
+}
+
+.process {
+  display: grid;
+  gap: 26px;
+  margin-top: clamp(56px, 8vw, 104px);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(12px, 1.4vw, 20px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  border-top: 1px solid var(--hairline-dark-40);
+  padding-top: 18px;
+}
+
+.stepLabel {
+  font-size: clamp(16px, 1.25vw, 19px);
+  letter-spacing: -0.014em;
+}
+
+.stepText {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted-dark);
+}
+
+.audiences {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.audiences li {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 10px 16px;
+  font-size: clamp(15px, 1.15vw, 18px);
+  letter-spacing: -0.014em;
+}
+
+@media (max-width: 1180px) {
+  .grid,
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .grid,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}

@@ -11,6 +11,10 @@ export default defineConfig({
     target: 'esnext',
     cssMinify: true,
     rollupOptions: {
+      input: {
+        main: 'index.html',
+        software: 'software/index.html',
+      },
       output: {
         manualChunks: {
           vendor: ['react', 'react-dom'],

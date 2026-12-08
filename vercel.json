@@ -41,6 +41,8 @@
     }
   ],
   "rewrites": [
+    { "source": "/software", "destination": "/software/index.html" },
+    { "source": "/software/", "destination": "/software/index.html" },
     {
       "source": "/((?!.*\\.[\\w]+$).*)",
       "destination": "/index.html"
